@@ -13,7 +13,7 @@ const SITE = {
   intro: "Electrical and Electronics Engineering student at Amrita Vishwa Vidyapeetham, Coimbatore. I build embedded systems, power electronics and computer vision projects, from schematic to working hardware.",
   email: "prnvblji1612@gmail.com",
   links: [
-    { label: "Download resume", url: "resume.pdf", primary: true },
+    { label: "Download resume", url: "Pranav_Balaji_Internship_Resume.docx", primary: true },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/pranav-balaji-t" },
     { label: "GitHub", url: "#" } /* TODO: put your GitHub profile URL here */
   ],
